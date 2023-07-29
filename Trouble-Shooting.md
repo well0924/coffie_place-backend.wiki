@@ -6,8 +6,8 @@
 
 3. Redis를 활용한 Cache적용
 
-4.
+4. 가게 크롤링
 
-5.
+5. githubaction으로 ci/cd구축
 
-6.
+6. aws로 배포

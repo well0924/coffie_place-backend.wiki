@@ -6,8 +6,10 @@
 
 3. Redis를 활용한 Cache적용
 
-4. 가게 크롤링
+4. [Mockito를 활용한 각 레이어별 테스트 코드 작성법](https://codingweb.tistory.com/131)
 
-5. githubaction으로 ci/cd구축
+5. 가게 크롤링
 
-6. aws로 배포
+6. githubaction으로 ci/cd구축
+
+7. aws로 배포

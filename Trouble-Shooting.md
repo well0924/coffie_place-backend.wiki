@@ -8,4 +8,8 @@
 
 4. [Mockito를 활용한 각 레이어별 테스트 코드 작성법](https://codingweb.tistory.com/131)
 
-5. github action을 활용한 ci/cd 구축
+5. swagger로 rest api 작성
+
+6. github action으로 ci구축
+
+

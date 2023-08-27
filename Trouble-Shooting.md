@@ -8,6 +8,9 @@
 
 4. [Mockito를 활용한 각 레이어별 테스트 코드 작성법](https://codingweb.tistory.com/131)
 
-5. github action으로 ci구축
+5. 이메일 발송 비동기처리로 속도 개선
+
+6. github action으로 ci구축
+
 
 
